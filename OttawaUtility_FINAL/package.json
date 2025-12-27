@@ -1,0 +1,17 @@
+{
+  "name": "ottawa-utility",
+  "version": "1.0.0",
+  "main": "src/start.js",
+  "scripts": {
+    "start": "node src/start.js",
+    "deploy": "node src/deploy-commands.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.17.3",
+    "mongoose": "^8.5.1",
+    "socket.io": "^4.7.5"
+  }
+}
